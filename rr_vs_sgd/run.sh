@@ -1,7 +1,4 @@
 #!/bin/bash
-# Activate the Python environment 'hxt'
-source /home/luoqijun/anaconda3/bin/activate hxt
-# Set the CUDA visible devices
 export CUDA_VISIBLE_DEVICES=0
 export REPETITION=1
 
